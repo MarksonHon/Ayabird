@@ -1,0 +1,311 @@
+export default {
+  common: {
+    outboundSetting: "Настройка исходящего узла",
+    setting: "Настройки",
+    about: "О программе",
+    loggedAs: "Текущий логин: <b>{username}</b>",
+    v2rayCoreStatus: "Статус v2ray-core",
+    checkRunning: "Проверка",
+    isRunning: "Работает",
+    notRunning: "Готово",
+    notLogin: "Пожалуйста, войдите",
+    latest: "Последняя",
+    local: "Текущая",
+    success: "УСПЕХ",
+    fail: "ПРОВАЛ",
+    message: "Сообщение",
+    none: "нет",
+    optional: "необязательно",
+    loadBalance: "Load Balance",
+    log: "Журнал",
+    darkTheme: "Темная тема",
+    lightTheme: "Светлая тема",
+    autoTheme: "Авто тема",
+  },
+  welcome: {
+    title: "Добро пожаловать",
+    docker: "Ayabird запускается в Docker. Версия: {version}",
+    default: "Ayabird запущен. Версия: {version}",
+    newVersion: "Обнаружена новая версия: {version}",
+    messages: [
+    ],
+  },
+  v2ray: {
+    start: "Пуск",
+    stop: "Стоп",
+  },
+  server: {
+    name: "Название сервера",
+    address: "Адрес сервера",
+    protocol: "Протокол",
+    latency: "Задержка",
+    lastSeenTime: "Last seen time",
+    lastTryTime: "Last try time",
+    messages: {
+      notAllowInsecure: "Согласно документации {name}, если вы используйте {name}, опция AllowInsecure запрещена.",
+      notRecommend: "Согласно документации {name}, если вы используете {name}, опция AllowInsecure не рекомендуется.",
+    },
+  },
+  InSecureConfirm: {
+    title: "Найдена небезопасная настройка",
+    message: "В конфигурации установлена опция <b>AllowInsecure</b> в значении true. Это может вызвать риски безопасности. Вы уверены, что хотите продолжить?",
+    confirm: "Понимаю, что делаю",
+    cancel: "отмена",
+  },
+  subscription: {
+    host: "Хост",
+    remarks: "Примечания",
+    timeLastUpdate: "Время последнего обновления",
+    numberServers: "Число серверов",
+    subscription: "Подписка",
+    autoSelect: "Автоматически подключаться к новым серверам после автоматичкского обновления подписки",
+  },
+  operations: {
+    name: "Операции",
+    update: "Обновить",
+    modify: "Изменить",
+    share: "Поделиться",
+    view: "Посмотреть",
+    delete: "Удалить",
+    create: "Создать",
+    import: "Импортировать",
+    inBatch: "Группа",
+    connect: "Подключиться",
+    disconnect: "Отключиться",
+    select: "Выбрать",
+    login: "Войти",
+    logout: "Выйти",
+    configure: "Настройка",
+    cancel: "Отмена",
+    saveApply: "Сохранить и применить",
+    confirm: "Подтвердить",
+    confirm2: "Точно подтвердить",
+    save: "Сохранить",
+    copyLink: "Скопировать ссылку",
+    helpManual: "Помощь и руководство",
+    yes: "Да",
+    no: "Нет",
+    switchSite: "Переключится в альтернативный сайт",
+    addOutbound: "Добавить исходящий узел",
+    domainsExcluded: "Исключённые домены"
+  },
+  register: {
+    title: "Создайте учётную запись администратора",
+    messages: [
+    ],
+  },
+  login: {
+    title: "Вход в систему",
+    username: "Имя пользователя",
+    password: "Пароль",
+  },
+  setting: {
+    transparentProxy: "Прозрачный прокси/Системный прокси",
+    transparentType: "Реализация прозрачного прокси/Системного прокси",
+    logLevel: "Уровень журнала",
+    pacMode: "Режим разделения трафика на порте с правилами",
+    mux: "Мультиплекс",
+    autoUpdateSub: "Автоматически обновлять подписки",    preferModeWhenUpdate: "Режим обновления подписок",
+    ipForwardOn: "IP форвардинг",
+    portSharingOn: "Port Sharing",
+    concurrency: "Параллелизм",
+    inboundSniffing: "Сниффер",
+    ssBackend: "Shadowsocks Backend",
+    trojanBackend: "Trojan Backend",
+    nodeBackend: "Backend",
+    options: {
+      trace: "Trace",
+      debug: "Debug",
+      info: "Info",
+      warn: "Warn",
+      error: "Error",
+      global: "Не разделять трафик",
+      direct: "Напрямую",
+      pac: "Зависит от порта правил",
+      whitelistCn: "Использовать прокси кроме CN сайтов",
+      sameAsPacMode: "Режим разделения трафика совпадает с режимом порта правил",
+      customRouting: "Настраиваемая адресация",
+      default: "По-умолчанию",
+      on: "Включено",
+      off: "Выключено",
+      updateSubWhenStart: "Обновлять подписки при запуске сервиса",
+      updateSubAtIntervals: "Обновлять подписки регулярно (в часах)",      dependTransparentMode: "Следовать за Прозрачным прокси/Системным Прокси",
+      closed: "Выключено",
+      advanced: "Расширенная настройка",
+      leastPing: "С наименьшей задержкой",
+      backendV2ray: "v2ray / xray",
+      backendSystemDefault: "По умолчанию",
+    },
+    messages: {
+      inboundSniffing: "Анализировать входящий трафик. Если эта опция выключена, часть трафик может быть не перенаправлена корректно.",
+      transparentProxy: "Согласно документации {name}, если включен прозрачный прокси, дополнительная настройка не требуется, и весь TCP-трафик будет проходить через Ayabird.",
+      transparentType: "★tproxy: поддерживает UDP, не поддерживает docker. ★redirect: дружествен для docker, не поддерживает UDP. ★tun (sing-box TUN): кроссплатформенный TUN-прокси.",
+      pacMode: `Здесь вы можете выбрать правила разделения трафика для порта с правилами. По-умолчанию, порт разделения трафика — 6431.`,
+      preventDnsSpoofing: "",
+      tcpFastOpen: "Упрощает процесс TCP-рукопожатия для ускорения установки соединения.",
+      mux: "Мультиплексирование TCP-соединений для сокращения количества рукопожатий.",
+      confirmEgressPorts: `<p>Вы настраиваете прозрачный прокси-сервер между локальными сетями, подтвердите белый список портов на выходе.</p>
+                          <p>Белый список:</p>
+                          <p>TCP: {tcpPorts}</p>
+                          <p>UDP: {udpPorts}</p>`,
+      grpcShouldWithTls: `gRPC должен быть с TLS`,
+      ssPluginImpl: "",
+    },
+  },
+  customAddressPort: {
+    title: "Адреса и порты",
+    serviceAddress: "Адрес сервиса",
+    portSocks5: "Порт SOCKS5",
+    portHttp: "Порт HTTP",
+    portSocks5WithPac: "Порт SOCKS5 (с правилами)",
+    portHttpWithPac: "Порт HTTP (с правилами)",
+    portVmess: "Порт VMess (с правилами)",
+    portVmessLink: "Ссылка порта VMess",
+    messages: [
+    ],
+  },
+  customRouting: {
+    title: "Настройка порта с правилами",
+    defaultRoutingRule: "Правило адресации по-умолчанию",
+    sameAsDefaultRule: "такой-же как порт по-умолчанию",
+    appendRule: "Вставить правило",
+    direct: "Напрямую",
+    proxy: "Прокси",
+    block: "Блокировать",
+    rule: "Правило",
+    domainFile: "Файл с доменами",
+    typeRule: "Тип правила",
+    messages: {
+      0: "Ayabird использует наборы правил sing-box; файлы SiteDat не нужны",
+      1: 'Чтобы создать SiteDat файл самому: <a href="https://github.com/ToutyRater/V2Ray-SiteDAT">ToutyRater/V2Ray-SiteDAT</a>',
+      2: "Поддерживается Multi-select",
+      noSiteDatFileFound: "SiteDat файл не найден в {V2RayLocationAsset}",
+      emptyRuleNotPermitted: "Пустые правила не разрешаются",
+    },
+  },
+  doh: {
+    title: "Настройка DoH сервера",
+    dohPriorityList: "Список приоритетных DoH серверов",
+    messages: [
+      'Список вариантов:<a href="https://dnscrypt.info/public-servers" target="_blank">публичных серверов</a>',
+      'Кроме того, настройка службы DoH на своем сервере хорошо работает во многих случаях <a href="https://github.com/facebookexperimental/doh-proxy" target="_blank">doh-proxy</a>. В этом случае, рекомендуется запустить сервер (doh-proxy/doh-httpproxy), предоставлявший сервис и клиент (doh-stub) подключающийся к doh.opendns.com и соединить их в связке, потому что вам сложно найти сервер который не загрязнем в целом загрязненном регионе.',
+    ],
+  },
+  dns: {
+    title: "DNS настройки",
+    help: "DNS справка",
+    helpTooltip: "Просмотреть документацию v2fly DNS",
+    colServer: "DNS сервер",
+    colDomains: "Список доменов",
+    colOutbound: "Исходящий",
+    serverPlaceholder: "Напр. 8.8.8.8 или https://dns.google/dns-query",
+    domainsPlaceholder: "По одному на строку, напр. geosite:cn\nОставьте пустым для резервного DNS",
+    addRule: "Добавить правило",
+    resetDefault: "Сбросить настройки",
+    errNoRules: "Необходимо хотя бы одно правило DNS",
+  },
+  egressPortWhitelist: {
+    title: "Настройка белового списка портов",
+    tcpPortWhitelist: "Белый список портов TCP",
+    udpPortWhitelist: "Белый список портов UDP",
+    messages: [
+    ],
+  },
+  configureServer: {
+    title: "Настройка сервера | Сервер",
+    servername: "Название сервера",
+    port: "Порт",
+    forceTLS: "Принудительно включить TLS",
+    noObfuscation: "Без обфускации",
+    httpObfuscation: "Обфускация под HTTP",
+    srtpObfuscation: "Обфускация под видео-звонки (SRTP)",
+    utpObfuscation: "Обфускация под Bittorrent (uTP)",
+    wechatVideoObfuscation: "Обфускация под видео-звонки Wechat",
+    dtlsObfuscation: "Обфускация под пакеты DTLS1.2",
+    wireguardObfuscation: "Обфускация под пакеты WireGuard",
+    hostObfuscation: "Хост",
+    pathObfuscation: "Путь",
+    seedObfuscation: "Сид",
+    username: "Имя пользователя",
+    password: "Пароль",
+    origin: "origin",
+    pinnedCertchainSha256: "pinned certificate chain sha256",
+  },
+  configureSubscription: {
+    title: "Настройка подписки",
+  },
+  import: {
+    message: "Введите ссылку на сервер или адрес подписки:",
+    batchMessage: "Одна ссылка сервера на строку:",
+    qrcodeError: "Не удалось найти верный QRCode, пожалуйста попробуйте снова",
+  },
+  delete: {
+    title: "Подтвердить УДАЛЕНИЕ",
+    message: "Вы уверены, что хотите удалить выбранные элементы? Это нельзя отменить.",
+  },
+  latency: {
+    message: "Тест задержки часто занимает много времени, пожалуйста подождите.",
+  },
+  version: {
+    higherVersionNeeded: "Для этой операции требуется версия Ayabird выше {version}",
+    v2rayInvalid: "Проверьте правильность установки ядра sing-box",
+    v2rayNotV5: "Несовместимая версия sing-box; пожалуйста обновите до последней версии",
+  },
+  about: `<p>Ayabird — это веб-панель управления для прокси-ядра sing-box.</p>
+          <p class="about-small">Порты по-умолчанию:</p>
+          <p class="about-small">6420: порт сервиса Ayabird</p>
+          <p class="about-small">6430: Mixed SOCKS+HTTP (без правил, прямо на прокси)</p>
+          <p class="about-small">6431: Mixed SOCKS+HTTP (с правилами разделения трафика)</p>
+          <p>Все данные хранятся локально.</p>
+          <p>Проблемы можно сообщить на <a href="https://github.com/qr243vbi/Ayabird/issues">issues</a>.</p>`,
+  axios: {
+    messages: {
+      optimizeBackend: "Изменить адрес сервиса Ayabird?",
+      noBackendFound: "Не удалось найти действительный адрес бэкэнда",
+      cannotCommunicate: [
+      ],
+    },
+    urls: {
+      usage: "https://github.com/qr243vbi/Ayabird",
+    },
+  },
+  routingA: {
+    messages: ["нажмите кнопку 'Помощь и руководство' для помощи"],
+  },
+  outbound: {
+    addMessage: "Введите имя выходного узла, который вы хотите добавить",
+    deleteMessage:
+      'Вы уверены, что хотите <b>УДАЛИТЬ</b> выходной узел "{outboundName}"? Это нельзя отменить.',
+  },
+  log: {
+    logModalTitle: "Просмотр журнала",
+    logsLabel: "Журнал",
+    refreshInterval: "Интервал обновления",
+    seconds: "секунд",
+    autoScoll: "Авто-пролистывание",
+    category: "Категория",
+    categories: {
+      all: "Все",
+      error: "Ошибка",
+      warn: "Предупреждение",
+      info: "Инфо",
+      debug: "Debug",
+      trace: "Trace",
+      other: "Другое",
+    },
+  },
+  domainsExcluded: {
+    title: "Исключённые домены",
+    messages: [
+    ],
+    formName: "Список исключённых доменов",
+    formPlaceholder: "courier.push.apple.com\nMijia Cloud\ndlg.io.mi.com"
+  },
+};
+
+
+
+
+
+
+
